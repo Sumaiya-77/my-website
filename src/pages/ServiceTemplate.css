@@ -1,0 +1,137 @@
+/* MAIN PAGE */
+
+.service-page {
+  padding: 200px 8% 100px; /* 🔥 IMPORTANT FIX */
+  background: linear-gradient(135deg, #07142d, #0a1b3f);
+  min-height: 100vh;
+  color: #ffffff;
+  position: relative;
+  z-index: 1;
+}
+
+/* BREADCRUMB */
+.service-breadcrumb {
+  font-size: 14px;
+  margin-bottom: 40px;
+  opacity: 0.8;
+}
+
+.service-breadcrumb a {
+  color: #8ea6ff;
+  text-decoration: none;
+}
+
+.service-breadcrumb span {
+  margin: 0 8px;
+}
+
+/* HERO */
+.service-hero {
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.service-hero h1 {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.service-hero p {
+  opacity: 0.8;
+  margin-bottom: 40px;
+}
+
+/* STATS */
+.service-stats {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+.service-stat-box h2 {
+  font-size: 28px;
+  color: #8f5cff;
+}
+
+.service-stat-box span {
+  display: block;
+  margin-top: 5px;
+  opacity: 0.7;
+}
+
+/* SECTION */
+.service-section {
+  margin-top: 120px;
+}
+
+.service-section-title {
+  text-align: center;
+  font-size: 30px;
+  margin-bottom: 60px;
+}
+
+/* CARDS */
+.service-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+.service-card {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 30px;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: 0.3s ease;
+  position: relative;
+  z-index: 2;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  border-color: #8f5cff;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+.service-card h3 {
+  margin-bottom: 15px;
+}
+
+.service-card p {
+  opacity: 0.75;
+  margin-bottom: 20px;
+}
+
+/* BUTTON */
+.service-btn {
+  display: inline-block;
+  text-align: center;
+  text-decoration: none;
+  background: linear-gradient(90deg, #7c4dff, #a84dff);
+  padding: 10px 20px;
+  border-radius: 30px;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+  position: relative;
+  z-index: 10;
+}
+
+.service-btn:hover {
+  transform: scale(1.05);
+  background: linear-gradient(90deg, #6a3cff, #9c3cff);
+}
+* {
+  pointer-events: auto !important;
+}
+body {
+  overflow-x: hidden;
+}
+
+.service-page {
+  position: relative;
+  z-index: 999;
+}

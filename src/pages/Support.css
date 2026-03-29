@@ -1,0 +1,180 @@
+.support-container{
+background:linear-gradient(135deg,#07142d,#0a1b3f);
+min-height:100vh;
+color:white;
+font-family:"Inter",sans-serif;
+padding-bottom:60px;
+}
+
+/* HERO */
+
+.support-hero{
+text-align:center;
+padding:120px 20px 70px;
+max-width:900px;
+margin:auto;
+}
+
+.support-hero h1{
+font-size:42px;
+margin-bottom:15px;
+}
+
+.support-hero span{
+color:#a78bfa;
+}
+
+.support-hero p{
+opacity:.75;
+font-size:18px;
+line-height:1.6;
+}
+
+/* GRID */
+
+.mentoring-grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:30px;
+max-width:1200px;
+margin:auto;
+padding:40px 20px;
+}
+
+/* CARDS */
+
+.mentoring-card{
+background:rgba(255,255,255,0.05);
+padding:30px;
+border-radius:16px;
+border:1px solid rgba(255,255,255,0.08);
+position:relative;
+transition:.3s;
+}
+
+.mentoring-card:hover{
+transform:translateY(-6px);
+border-color:#8f5cff;
+}
+
+.highlight{
+border:2px solid #8f5cff;
+}
+
+.badge{
+position:absolute;
+top:-12px;
+left:20px;
+background:#8f5cff;
+padding:4px 12px;
+border-radius:20px;
+font-size:12px;
+}
+
+.mentoring-card h2{
+margin-bottom:15px;
+}
+
+.mentoring-card ul{
+list-style:none;
+padding:0;
+line-height:1.8;
+}
+
+.mentoring-card li{
+opacity:.85;
+}
+
+.duration{
+margin-top:20px;
+color:#a78bfa;
+}
+
+/* COLLAB SECTION */
+
+.collaboration{
+padding:80px 20px;
+text-align:center;
+max-width:1200px;
+margin:auto;
+}
+
+.collaboration h2{
+margin-bottom:20px;
+font-size:32px;
+}
+
+.collaboration p{
+opacity:.75;
+max-width:800px;
+margin:auto;
+margin-bottom:40px;
+}
+
+.collaboration-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+}
+
+.collab-card{
+background:rgba(255,255,255,0.05);
+padding:25px;
+border-radius:14px;
+border:1px solid rgba(255,255,255,0.08);
+transition:.3s;
+}
+
+.collab-card:hover{
+transform:translateY(-5px);
+border-color:#8f5cff;
+}
+
+.collab-card h3{
+margin-bottom:10px;
+}
+
+/* CTA */
+
+.support-cta{
+text-align:center;
+padding:80px 20px;
+}
+
+.support-cta h2{
+font-size:32px;
+margin-bottom:10px;
+}
+
+.support-cta p{
+opacity:.75;
+margin-bottom:25px;
+}
+
+.support-cta button{
+background:linear-gradient(90deg,#7c4dff,#a84dff);
+border:none;
+padding:14px 32px;
+border-radius:30px;
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+.mentoring-grid{
+grid-template-columns:1fr;
+}
+
+.collaboration-grid{
+grid-template-columns:1fr;
+}
+
+.support-hero h1{
+font-size:32px;
+}
+
+}
